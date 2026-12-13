@@ -1,0 +1,192 @@
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #f8f9ff, #eef1f8);
+    color: #25283d;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* MAIN CONTAINER */
+
+.container {
+    width: 92%;
+    max-width: 1400px;
+    margin: auto;
+    padding: 35px 0;
+}
+
+/* HEADINGS */
+
+h1 {
+    font-size: 38px;
+    font-weight: 800;
+    color: #24243e;
+    margin-bottom: 10px;
+    letter-spacing: -1px;
+}
+
+h2 {
+    font-size: 27px;
+    margin-bottom: 20px;
+    color: #343653;
+}
+
+/* SEARCH AND FILTER */
+
+input,
+select {
+    padding: 13px 16px;
+    margin: 8px 5px 25px 0;
+    border: 1px solid #dfe3ef;
+    border-radius: 12px;
+    background: white;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus,
+select:focus {
+    border-color: #7161ef;
+    box-shadow: 0 0 0 3px rgba(113, 97, 239, 0.12);
+}
+
+/* PRODUCT GRID */
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 28px;
+    margin-top: 25px;
+}
+
+/* PRODUCT CARD */
+
+.product-card {
+    background: rgba(255, 255, 255, 0.95);
+    border: 1px solid #e9eaf3;
+    border-radius: 22px;
+    padding: 22px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(40, 45, 90, 0.06);
+    transition: all 0.3s ease;
+    overflow: hidden;
+}
+
+.product-card:hover {
+    transform: translateY(-9px);
+    box-shadow: 0 18px 35px rgba(40, 45, 90, 0.13);
+    border-color: #c9c2ff;
+}
+
+/* PRODUCT IMAGE */
+
+.product-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: contain;
+    padding: 12px;
+    margin-bottom: 15px;
+    transition: transform 0.4s ease;
+}
+
+.product-card:hover img {
+    transform: scale(1.08);
+}
+
+/* PRODUCT TITLE */
+
+.product-card a {
+    font-size: 16px;
+    font-weight: 650;
+    color: #30304d;
+    line-height: 1.5;
+}
+
+.product-card a:hover {
+    color: #7161ef;
+}
+
+/* PRICE */
+
+.product-card p {
+    margin-top: 9px;
+    font-size: 17px;
+    font-weight: 700;
+    color: #25283d;
+}
+
+/* BUTTONS */
+
+button {
+    background: linear-gradient(135deg, #7161ef, #5141c9);
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #5141c9, #392caa);
+    transform: scale(1.04);
+    box-shadow: 0 6px 15px rgba(81, 65, 201, 0.25);
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .container {
+        width: 94%;
+    }
+
+    h1 {
+        font-size: 29px;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .product-card {
+        padding: 14px;
+        border-radius: 17px;
+    }
+
+    .product-card img {
+        height: 145px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    input,
+    select {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+}
